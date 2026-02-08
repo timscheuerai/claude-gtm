@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables (NEVER commit)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# CSV data files
+data/*.csv
+data/processed/
+
+# IDE
+.vscode/
+.idea/
+
+# Trigger.dev local files
+.trigger/
+
+# Claude Code local settings
+.claude/
